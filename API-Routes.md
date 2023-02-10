@@ -220,3 +220,39 @@ user's information.
       }
     }
     ```
+## TEES
+
+### Get all Tees
+
+Returns all the tees.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/tees
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Tees": [
+        {
+          "id": 1,
+          "userId": 1,
+          "name": "T-shirt",
+          "brand": "Tee Company",
+          "imgUrl": "image url",
+          "url": "url to shirt sale page",
+          "price": 29.99,
+          "brandUrl": "url to brand home page",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+        }
+      ]
+    }
+    ```

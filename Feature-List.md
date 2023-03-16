@@ -12,7 +12,11 @@
 * Logged in users can click the heart icon on a Tee image to add it to their list of favorites.
 * Logged in users can view their list of Faves by clicking on "My Faves" in the drop down nav button.
 
+## Reviews
+* Logged in users can leave a review on a shirt they have not already left a review for.
+* Logged in users can edit or delete their review.
+* All users can view reviews on individual shirt pages.
+
 ## Future Features
-* Reviews
 * Search
 * Dark Mode
